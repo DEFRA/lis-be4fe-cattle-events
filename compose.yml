@@ -9,7 +9,7 @@ services:
     env_file:
       - 'compose/aws.env'
     environment:
-      FLOCI_DEFAULT_REGION: eu-west-2
+      FLOCI_DEFAULT_REGION: eu-west-2 
     volumes:
       - ./compose/floci/start.d:/etc/floci/init/start.d:ro
     networks:
